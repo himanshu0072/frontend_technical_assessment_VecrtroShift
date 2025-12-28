@@ -1,0 +1,45 @@
+/* Node container */
+.vs-node {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px;
+  min-width: 180px;
+  font-family: Inter, system-ui, sans-serif;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Node title */
+.vs-node-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 4px;
+}
+
+/* Node content */
+.vs-node-content {
+  font-size: 13px;
+  color: #374151;
+}
+
+/* Handles */
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #6366f1;
+  border: 1px solid white;
+}
+
+/* Hover */
+.vs-node:hover {
+  border-color: #6366f1;
+}
+
+
+.react-flow__node.selected .vs-node {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
